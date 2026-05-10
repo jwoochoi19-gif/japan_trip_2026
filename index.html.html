@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>일본 가족여행 2026 | 오사카·나라·교토·고베</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@300;400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a2e;
+    --red: #c0392b;
+    --gold: #b8860b;
+    --muted: #6b6b80;
+    --bg: #faf9f6;
+    --card: #ffffff;
+    --border: #e8e4dd;
+    --done: #27ae60;
+    --blue: #2c3e7a;
+    --light-blue: #eef2ff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  /* ── 표지 ── */
+  .cover {
+    background: var(--ink);
+    color: white;
+    padding: 60px 48px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 300px; height: 300px;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .cover::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: 40px;
+    width: 200px; height: 200px;
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 50%;
+  }
+  .cover-tag {
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 20px;
+    font-family: 'Noto Sans KR', sans-serif;
+    font-weight: 300;
+  }
+  .cover-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 52px;
+    line-height: 1.1;
+    margin-bottom: 8px;
+    letter-spacing: -1px;
+  }
+  .cover-sub {
+    font-size: 22px;
+    color: rgba(255,255,255,0.5);
+    font-weight: 300;
+    margin-bottom: 40px;
+    font-family: 'Noto Serif KR', serif;
+  }
+  .cover-meta {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .cover-meta-item {
+    border-left: 2px solid rgba(255,255,255,0.15);
+    padding-left: 16px;
+  }
+  .cover-meta-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.35);
+    display: block;
+    margin-bottom: 2px;
+  }
+  .cover-meta-val {
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.9);
+  }
+
+  /* ── 본문 레이아웃 ── */
+  .content { max-width: 860px; margin: 0 auto; padding: 0 32px 80px; }
+
+  /* ── 섹션 헤더 ── */
+  .section {
+    margin-top: 52px;
+  }
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--ink);
+  }
+  .section-num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 36px;
+    color: var(--border);
+    line-height: 1;
+    user-select: none;
+  }
+  .section-title {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: -0.3px;
+  }
+
+  /* ── 테이블 ── */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 8px;
+    font-size: 13px;
+  }
+  thead tr {
+    background: var(--ink);
+    color: white;
+  }
+  thead th {
+    padding: 10px 14px;
+    text-align: left;
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  tbody tr:nth-child(even) { background: #f5f4f0; }
+  tbody tr:nth-child(odd) { background: white; }
+  tbody td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+
+  /* ── 일별 카드 ── */
+  .day-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    margin-bottom: 24px;
+    overflow: hidden;
+  }
+  .day-header {
+    background: var(--blue);
+    color: white;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .day-badge {
+    font-family: 'DM Serif Display', serif;
+    font-size: 28px;
+    line-height: 1;
+    opacity: 0.4;
+  }
+  .day-info { flex: 1; }
+  .day-date {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.6;
+    font-weight: 300;
+  }
+  .day-name {
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Noto Serif KR', serif;
+  }
+  .day-hotel {
+    font-size: 11px;
+    opacity: 0.5;
+    text-align: right;
+  }
+  .day-hotel-label { display: block; font-size: 9px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 2px; }
+
+  /* 이동 배너 */
+  .transport-bar {
+    background: var(--light-blue);
+    border-left: 3px solid var(--blue);
+    padding: 10px 16px;
+    font-size: 12.5px;
+    color: var(--blue);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .transport-bar-text { flex: 1; }
+  .route-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 11px; font-weight: 700;
+    color: white; background: var(--blue);
+    text-decoration: none; padding: 4px 10px;
+    border-radius: 20px; white-space: nowrap; flex-shrink: 0;
+  }
+  .route-link:hover { background: #1a2d6b; }
+
+  /* 일정 내용 */
+  .day-body { padding: 16px 20px; }
+  .place-item {
+    display: flex;
+    gap: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .place-item:last-child { border-bottom: none; }
+  .place-icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+  .place-name { font-weight: 600; font-size: 13.5px; margin-bottom: 2px; }
+  .place-desc { font-size: 12.5px; color: var(--muted); }
+  .map-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 11px; color: var(--blue); font-weight: 600;
+    text-decoration: none; margin-top: 5px;
+    padding: 2px 8px; border: 1px solid #c5d0ec;
+    border-radius: 20px; background: #f5f7ff;
+  }
+  .map-link:hover { background: var(--blue); color: white; border-color: var(--blue); }
+
+  /* 귀국 타임라인 */
+  .timeline { padding: 16px 20px; }
+  .timeline-row {
+    display: flex;
+    gap: 16px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    align-items: flex-start;
+  }
+  .timeline-row:last-child { border-bottom: none; }
+  .timeline-time {
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--blue);
+    min-width: 90px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timeline-desc { font-size: 13px; }
+
+  /* ── 체크리스트 ── */
+  .checklist-section { margin-bottom: 24px; }
+  .checklist-title {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--border);
+  }
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 7px 0;
+    border-bottom: 1px dashed var(--border);
+    font-size: 13px;
+  }
+  .check-item:last-child { border-bottom: none; }
+  .check-box {
+    width: 16px; height: 16px;
+    border: 1.5px solid var(--border);
+    border-radius: 2px;
+    flex-shrink: 0;
+    margin-top: 2px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .check-box.done {
+    background: var(--done);
+    border-color: var(--done);
+    color: white;
+    font-size: 10px;
+  }
+  .check-text.done { color: var(--muted); text-decoration: line-through; }
+
+  /* ── 메모 ── */
+  .memo-list { list-style: none; }
+  .memo-list li {
+    padding: 8px 0 8px 20px;
+    border-bottom: 1px dashed var(--border);
+    font-size: 13px;
+    color: var(--muted);
+    position: relative;
+  }
+  .memo-list li::before {
+    content: '—';
+    position: absolute; left: 0;
+    color: var(--border);
+  }
+  .memo-list li:last-child { border-bottom: none; }
+
+  /* ── 항공편 카드 ── */
+  .flight-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .flight-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 20px;
+    border-radius: 2px;
+  }
+  .flight-label {
+    font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 10px; font-weight: 700;
+  }
+  .flight-route {
+    display: flex; align-items: center; gap: 10px; margin-bottom: 10px;
+  }
+  .flight-city { font-family: 'DM Serif Display', serif; font-size: 22px; }
+  .flight-arrow { color: var(--muted); font-size: 18px; }
+  .flight-detail { font-size: 12px; color: var(--muted); line-height: 2; }
+  .flight-detail b { color: var(--ink); }
+
+  /* ── 완료 버튼 ── */
+  .place-item {
+    position: relative;
+  }
+  .done-btn {
+    position: absolute;
+    top: 10px;
+    right: 0;
+    background: none;
+    border: 1px solid #999;
+    border-radius: 20px;
+    font-size: 11px;
+    color: #111;
+    padding: 2px 10px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s;
+    font-family: 'Noto Sans KR', sans-serif;
+  }
+  .done-btn:hover { border-color: #27ae60; color: #27ae60; }
+  .done-btn.completed { background: #f0f0f0; border-color: #ccc; color: #999; }
+
+  .place-item.completed {
+    opacity: 0.35;
+    filter: grayscale(100%);
+    pointer-events: none;
+  }
+  .place-item.completed .done-btn {
+    pointer-events: all;
+    opacity: 1;
+    filter: none;
+  }
+
+  /* 오전/오후 블록 완료 */
+  .time-block {
+    position: relative;
+  }
+  .time-block.completed {
+    opacity: 0.35;
+    filter: grayscale(100%);
+  }
+  .time-block.completed .done-btn-block {
+    opacity: 1;
+    filter: none;
+    pointer-events: all;
+  }
+  .done-btn-block {
+    position: absolute;
+    top: 8px;
+    right: 16px;
+    background: none;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 20px;
+    font-size: 11px;
+    color: rgba(255,255,255,0.8);
+    padding: 2px 10px;
+    cursor: pointer;
+    white-space: nowrap;
+    font-family: 'Noto Sans KR', sans-serif;
+    transition: all 0.2s;
+  }
+  .done-btn-block:hover { background: rgba(255,255,255,0.2); }
+  .done-btn-block.completed { color: #aaa; border-color: #ccc; background: #f5f5f5; }
+
+  #block_evening.completed {
+    opacity: 0.35;
+    filter: grayscale(100%);
+  }
+  #block_evening.completed ~ .day-body {
+    opacity: 0.35;
+    filter: grayscale(100%);
+    pointer-events: none;
+  }
+
+  /* ── 프린트 ── */
+  @media print {
+    body { font-size: 12px; background: white; }
+    .cover { padding: 40px 36px; }
+    .cover-title { font-size: 40px; }
+    .content { padding: 0 24px 40px; }
+    .section { margin-top: 36px; }
+    .day-card { break-inside: avoid; }
+    .flight-cards { grid-template-columns: 1fr 1fr; }
+    .done-btn, .done-btn-block { display: none; }
+  }
+</style>
+<script>
+function selectLunch(n) {
+  const labels = {1: '🥩 와규 스키야키', 2: '🍣 스시', 3: '🍜 라멘'};
+  [1,2,3].forEach(i => {
+    const el = document.getElementById('lunch_opt' + i);
+    if (el) {
+      el.style.border = i === n ? '2px solid #1F3864' : '2px solid #e8e4dd';
+      el.querySelector('div').style.background = i === n ? '#eef2ff' : '#fafafa';
+    }
+  });
+  const sel = document.getElementById('lunch_selected');
+  if (sel) {
+    sel.style.display = 'block';
+    sel.textContent = '✅ 선택: ' + labels[n];
+  }
+  try { localStorage.setItem('lunch_choice', n); } catch(e) {}
+}
+function toggleDone(btn, targetId) {
+  const target = document.getElementById(targetId);
+  if (!target) return;
+  const isDone = target.classList.toggle('completed');
+  btn.textContent = isDone ? '↩ 되돌리기' : '✓ 완료';
+  btn.classList.toggle('completed', isDone);
+  // 상태 저장
+  try { localStorage.setItem('done_' + targetId, isDone ? '1' : '0'); } catch(e) {}
+}
+function toggleBlockDone(btn, targetId) {
+  const target = document.getElementById(targetId);
+  if (!target) return;
+  const isDone = target.classList.toggle('completed');
+  btn.textContent = isDone ? '↩ 되돌리기' : '✓ 완료';
+  btn.classList.toggle('completed', isDone);
+  try { localStorage.setItem('done_' + targetId, isDone ? '1' : '0'); } catch(e) {}
+}
+// 페이지 로드 시 상태 복원
+window.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('[id^="item_"], [id^="block_"]').forEach(function(el) {
+    try {
+      if (localStorage.getItem('done_' + el.id) === '1') {
+        el.classList.add('completed');
+        const btn = el.querySelector('.done-btn, .done-btn-block');
+        if (btn) { btn.textContent = '↩ 되돌리기'; btn.classList.add('completed'); }
+      }
+    } catch(e) {}
+  });
+  // 점심 선택 복원
+  try {
+    const lc = localStorage.getItem('lunch_choice');
+    if (lc) selectLunch(parseInt(lc));
+  } catch(e) {}
+});
+</script>
+</head>
+<body>
+
+<!-- 표지 -->
+<div class="cover">
+  <div class="cover-tag">Family Travel Plan</div>
+  <div class="cover-title">Japan 2026</div>
+  <div class="cover-sub">일본 가족여행 플랜</div>
+  <div class="cover-meta">
+    <div class="cover-meta-item">
+      <span class="cover-meta-label">기간</span>
+      <span class="cover-meta-val">5월 12일(화) — 16일(토)</span>
+    </div>
+    <div class="cover-meta-item">
+      <span class="cover-meta-label">일정</span>
+      <span class="cover-meta-val">4박 5일</span>
+    </div>
+    <div class="cover-meta-item">
+      <span class="cover-meta-label">지역</span>
+      <span class="cover-meta-val">오사카 · 나라 · 교토 · 고베</span>
+    </div>
+    <div class="cover-meta-item">
+      <span class="cover-meta-label">인원</span>
+      <span class="cover-meta-val">가족 4인 (성인 3 + 소아 1)</span>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+
+  <!-- 1. 항공편 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <span class="section-title">✈️ 항공편 확정</span>
+    </div>
+    <div class="flight-cards">
+      <div class="flight-card">
+        <div class="flight-label">출국 · Departure</div>
+        <div class="flight-route">
+          <span class="flight-city">ICN</span>
+          <span class="flight-arrow">→</span>
+          <span class="flight-city">KIX</span>
+        </div>
+        <div class="flight-detail">
+          <b>편명</b> BX 174<br>
+          <b>날짜</b> 2026. 05. 12 (화)<br>
+          <b>출발</b> 인천 12:40 → 간사이 도착 약 14:50<br>
+          <b>터미널</b> 인천 제2터미널
+        </div>
+      </div>
+      <div class="flight-card">
+        <div class="flight-label">귀국 · Return</div>
+        <div class="flight-route">
+          <span class="flight-city">KIX</span>
+          <span class="flight-arrow">→</span>
+          <span class="flight-city">ICN</span>
+        </div>
+        <div class="flight-detail">
+          <b>편명</b> OZ 113 (A350)<br>
+          <b>날짜</b> 2026. 05. 16 (토)<br>
+          <b>출발</b> 간사이 19:45 → 인천 21:40<br>
+          <b>터미널</b> 간사이 제2터미널
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. 일별 일정 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <span class="section-title">📅 일별 상세 일정</span>
+    </div>
+
+    <!-- DAY 1 -->
+    <div class="day-card">
+      <div class="day-header">
+        <div class="day-badge">1</div>
+        <div class="day-info">
+          <div class="day-date">May 12, Tuesday</div>
+          <div class="day-name">오사카 도착</div>
+        </div>
+        <div class="day-hotel">
+          <span class="day-hotel-label">숙소</span>
+          유니버셜 포트 호텔
+          <a href="https://www.hotel-universalport.jp/ko/" target="_blank" style="display:block;font-size:10px;color:rgba(255,255,255,0.55);text-decoration:underline;margin-top:3px;">🌐 홈페이지</a>
+        </div>
+      </div>
+      <div class="day-body">
+
+        <!-- 인천공항 할일 -->
+        <div class="place-item" style="background:#f0f4ff;border-left:3px solid #2c3e7a;padding-left:12px;margin-left:-12px;" id="item_1">
+        <button class="done-btn" onclick="toggleDone(this, 'item_1')">✓ 완료</button>
+          <div class="place-icon">🛫</div>
+          <div style="width:100%;">
+            <div class="place-name" style="color:#2c3e7a;">인천국제공항 출발 전 할일 (제2터미널)</div>
+            <div class="place-desc" style="margin-bottom:8px;">BX174 · 12:40 출발 — 최소 2시간 전 도착 권장</div>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div style="display:flex;align-items:flex-start;gap:10px;font-size:13px;">
+                <span style="background:#2c3e7a;color:white;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;margin-top:1px;">1</span>
+                <div>
+                  <b>무제한 와이파이 수령</b> &nbsp;<span style="color:#999;font-size:11px;">9:00~12:00 / 제2터미널</span><br>
+                  <span style="color:var(--muted);font-size:12px;">클룩 앱에서 수령 장소 미리 확인 후 방문</span>
+                </div>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;font-size:13px;">
+                <span style="background:#2c3e7a;color:white;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;margin-top:1px;">2</span>
+                <div>
+                  <b>엔화 환전</b> &nbsp;<span style="color:#999;font-size:11px;">30만원 / 제2터미널 환전소</span><br>
+                  <span style="color:var(--muted);font-size:12px;">출국장 입장 전 1층 환전소 이용 권장</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 비행 -->
+        <div class="place-item" id="item_2">
+        <button class="done-btn" onclick="toggleDone(this, 'item_2')">✓ 완료</button>
+          <div class="place-icon">✈️</div>
+          <div>
+            <div class="place-name">BX174 탑승 · 인천 → 간사이</div>
+            <div class="place-desc">인천 12:40 출발 / 간사이공항 도착 후 입국심사</div>
+          </div>
+        </div>
+
+        <!-- 이동 배너 -->
+      </div>
+      <div class="transport-bar">
+        <span class="transport-bar-text">
+          🚆 간사이공항 → (JR 간쿠쾌속, 약 50분) → <b>니시쿠조역 환승</b> → (JR 유메사키선, 2정거장, 약 3분) → 유니버셜시티역 → (도보 5분) → 유니버셜 포트 호텔<br>
+          <span style="font-size:11px;font-weight:400;">💡 아빠 하루카 바우처: 간사이공항→니시쿠조 유효 / 니시쿠조→유니버셜시티는 ICOCA 사용 · 환승 시 개찰구 밖으로 나오지 말고 플랫폼만 이동</span>
+        </span>
+        <div style="display:flex;gap:8px;flex-shrink:0;flex-wrap:wrap;">
+          <a class="route-link" href="https://www.google.com/maps/dir/?api=1&origin=34.431999,135.236601&destination=34.666366,135.438085&travelmode=transit" target="_blank">🗺️ 경로 보기</a>
+          <a class="route-link" style="background:#27ae60;" href="https://drive.google.com/file/d/16CDz5HVg2GJINRtL9OMK8_hfLMzxRG1B/view?usp=drive_link" target="_blank">📄 아빠 하루카</a>
+          <a class="route-link" style="background:#8e44ad;" href="https://drive.google.com/file/d/1Xpfq8maibztEKxZWD48Gq8PLmXMHvZpb/view?usp=drive_link" target="_blank">📄 가족 조이패스</a>
+        </div>
+      </div>
+      <div class="day-body">
+
+        <!-- 간사이공항 할일 -->
+        <div class="place-item" style="background:#fffbf0;border-left:3px solid #e67e22;padding-left:12px;margin-left:-12px;" id="item_3">
+        <button class="done-btn" onclick="toggleDone(this, 'item_3')">✓ 완료</button>
+          <div class="place-icon">🛬</div>
+          <div style="width:100%;">
+            <div class="place-name" style="color:#e67e22;">간사이공항 도착 후 할일</div>
+            <div style="margin-top:8px;display:flex;flex-direction:column;gap:8px;">
+              <div style="display:flex;align-items:flex-start;gap:10px;font-size:13px;">
+                <span style="background:#e67e22;color:white;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;margin-top:1px;">1</span>
+                <div>
+                  <b>비짓 재팬(Visit Japan Web) QR 준비 후 입국심사</b><br>
+                  <span style="color:var(--muted);font-size:12px;">미리 등록한 QR 코드로 입국심사 + 세관신고 빠르게 완료</span><br>
+                  <a href="https://www.vjw.digital.go.jp/main/#/vjwpti006" target="_blank" style="display:inline-flex;align-items:center;gap:4px;margin-top:4px;font-size:11px;color:#e67e22;font-weight:700;text-decoration:none;border:1px solid #e67e22;border-radius:20px;padding:2px 10px;background:#fff8f0;">🇯🇵 비짓 재팬 QR 열기</a>
+                </div>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;font-size:13px;">
+                <span style="background:#e67e22;color:white;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;margin-top:1px;">2</span>
+                <div>
+                  <b>ICOCA 카드 구매</b><br>
+                  <span style="color:var(--muted);font-size:12px;">입국장 나오면 바로 JR 티켓 카운터에서 구매 / 1인당 2,000엔 (보증금 500엔 포함)</span>
+                </div>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;font-size:13px;">
+                <span style="background:#e67e22;color:white;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;margin-top:1px;">3</span>
+                <div>
+                  <b>JR 하루카 QR 확인 후 탑승</b><br>
+                  <span style="color:var(--muted);font-size:12px;">아빠: 하루카 바우처 QR / 아내·자녀: 조이패스 QR — 게이트에서 각자 제시</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 호텔 체크인 -->
+        <div class="place-item" id="item_4">
+        <button class="done-btn" onclick="toggleDone(this, 'item_4')">✓ 완료</button>
+          <div class="place-icon">🏨</div>
+          <div>
+            <div class="place-name">유니버셜 포트 호텔 체크인</div>
+            <div class="place-desc">USJ 도보 5분 거리 / 저녁 USJ 주변 식사</div>
+            <div style="margin:6px 0;">
+              <a href="https://www.hotel-universalport.jp/ko/" target="_blank" style="display:inline-flex;align-items:center;gap:4px;font-size:11px;color:#1F3864;font-weight:700;text-decoration:none;border:1px solid #1F3864;border-radius:20px;padding:3px 10px;background:#f0f4ff;">🌐 호텔 홈페이지</a>
+            </div>
+            <div style="background:#fff3e0;border-radius:6px;padding:8px 12px;margin:6px 0;font-size:12px;border-left:3px solid #e67e22;">
+              <b style="color:#e67e22;">⚠️ 체크인 시 프런트에 꼭 물어보세요!</b><br>
+              <span style="color:#555;">3일차(5/14) 아침에 교토 호텔로 짐 배송 예정 → 야마토 운수(タクキュービン) 이용 가능 여부 및 접수 방법 사전 확인</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 저녁 외출 -->
+        <div class="place-item" id="item_5">
+        <button class="done-btn" onclick="toggleDone(this, 'item_5')">✓ 완료</button>
+          <div class="place-icon">🛍️</div>
+          <div style="width:100%;">
+            <div class="place-name">신사이바시 쇼핑 + 저녁 <span style="color:#888;font-size:12px;">18:00~ / 짐 두고 출발</span></div>
+            <div class="place-desc">유니버셜 포트 호텔 → 유니버셜시티역 → 난바역 / 약 30분</div>
+            <div style="background:#f0f4ff;border-radius:6px;padding:8px 12px;margin:6px 0;font-size:12px;">
+              <div style="font-weight:700;color:#2c3e7a;margin-bottom:6px;">🗺️ 신사이바시 동선</div>
+              <div style="display:flex;flex-direction:column;gap:6px;">
+
+                <div style="display:flex;align-items:center;gap:10px;">
+                  <span style="background:#1F3864;color:white;border-radius:50%;width:22px;height:22px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;">1</span>
+                  <div style="flex:1;font-size:12.5px;"><b>미즈노 신사이바시</b> — 스니커즈 전문 / 11:00~21:00 / 세금 환급 가능</div>
+                  <a href="https://maps.google.com/?place_id=ChIJvWs1sbLnAGARsu5gs2n_WVI" target="_blank" style="color:#2c3e7a;font-weight:700;font-size:11px;text-decoration:none;border:1px solid #c5d0ec;border-radius:20px;padding:1px 7px;background:#f5f7ff;flex-shrink:0;">📍 지도</a>
+                </div>
+
+                <div style="display:flex;align-items:center;gap:10px;">
+                  <span style="background:#1F3864;color:white;border-radius:50%;width:22px;height:22px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;">2</span>
+                  <div style="flex:1;font-size:12.5px;"><b>꼼데가르송 오사카</b> — 11:00~20:00 / 미즈노에서 도보 5분</div>
+                  <a href="https://maps.google.com/?place_id=ChIJm0ifGhrnAGARDGYMR6Gxfy0" target="_blank" style="color:#2c3e7a;font-weight:700;font-size:11px;text-decoration:none;border:1px solid #c5d0ec;border-radius:20px;padding:1px 7px;background:#f5f7ff;flex-shrink:0;">📍 지도</a>
+                </div>
+
+                <div style="display:flex;align-items:center;gap:10px;">
+                  <span style="background:#1F3864;color:white;border-radius:50%;width:22px;height:22px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;">3</span>
+                  <div style="flex:1;font-size:12.5px;"><b>도톤보리 저녁 식사</b> — 쇼핑 후 도보 10분 / 타코야키·라멘·이자카야 등</div>
+                  <a href="https://maps.google.com/?place_id=ChIJVVVFgBPnAGARLbCliBbVOI8" target="_blank" style="color:#2c3e7a;font-weight:700;font-size:11px;text-decoration:none;border:1px solid #c5d0ec;border-radius:20px;padding:1px 7px;background:#f5f7ff;flex-shrink:0;">📍 도톤보리</a>
+                </div>
+
+              </div>
+              <div style="margin-top:6px;color:#888;font-size:11px;">💡 미즈노 → 꼼데가르송 도보 5분 / 꼼데가르송 → 도톤보리 도보 10분 / 전부 연속 동선으로 가능</div>
+            </div>
+            <a class="route-link" style="background:#1F3864;font-size:11px;" href="https://www.google.com/maps/dir/?api=1&origin=34.666366,135.438085&destination=34.6705672,135.5014196&travelmode=transit" target="_blank">🗺️ 호텔 → 미즈노 경로</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="day-card">
+      <div class="day-header">
+        <div class="day-badge">2</div>
+        <div class="day-info">
+          <div class="day-date">May 13, Wednesday</div>
+          <div class="day-name">USJ 하루 종일</div>
+        </div>
+        <div class="day-hotel">
+          <span class="day-hotel-label">숙소</span>
+          유니버셜 포트 호텔
+          <a href="https://www.hotel-universalport.jp/ko/" target="_blank" style="display:block;font-size:10px;color:rgba(255,255,255,0.55);text-decoration:underline;margin-top:3px;">🌐 홈페이지</a>
+        </div>
+      </div>
+      <div class="transport-bar">
+        <span class="transport-bar-text">🚶 유니버셜 포트 호텔 → USJ 입구 도보 5분<br>
+        <span style="font-size:11px;font-weight:400;">💡 07:35 입구 도착 목표 / USJ 앱으로 닌텐도 월드 오후 입장 시간 미리 선점!</span></span>
+        <a class="route-link" href="https://www.google.com/maps/dir/?api=1&origin=34.666366,135.438085&destination=34.665677,135.432319&travelmode=walking" target="_blank">🗺️ 경로 보기</a>
+      </div>
+
+      <!-- 오전: USJ 입장 -->
+      <!-- 아침 일정 -->
+      <div style="background:#fff8e8;border-left:4px solid #f39c12;padding:10px 20px;font-size:12px;font-weight:700;color:#7d5c00;letter-spacing:1px;">
+        🌅 아침 일정
+      </div>
+      <div class="day-body">
+        <div class="place-item" id="item_day2_breakfast">
+        <button class="done-btn" onclick="toggleDone(this, 'item_day2_breakfast')">✓ 완료</button>
+          <div class="place-icon">🍳</div>
+          <div style="width:100%;">
+            <div class="place-name">조식 — Restaurant Port Dining Rico Rico</div>
+            <div class="place-desc">뷔페 조식 · 07:00~10:30 / <b style="color:#c0392b;">07:00 오픈과 동시에 입장 → 30분 안에 마치고 출발!</b></div>
+            <div style="background:#fff3e0;border-radius:6px;padding:8px 12px;margin:6px 0;font-size:12px;">
+              <div style="display:flex;flex-direction:column;gap:3px;color:#444;">
+                <div>⏰ <b>06:50</b> 기상 · 준비</div>
+                <div>⏰ <b>07:00</b> 조식 시작</div>
+                <div>⏰ <b>07:30</b> 조식 마치고 USJ 입구로 출발 🏃</div>
+                <div>⏰ <b>07:35</b> USJ 입구 도착 (호텔 → 도보 5분)</div>
+              </div>
+              <div style="margin-top:6px;color:#888;font-size:11px;">💡 USJ 공식 오픈 전 줄 서기 필수 — 오픈 즉시 백드롭 라이드로 직행!</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="block_morning" style="background:#e8f4e8;border-left:4px solid #27ae60;padding:10px 20px;font-size:12px;font-weight:700;color:#1a5c2a;letter-spacing:1px;position:relative;">
+        🌅 오전 — USJ 입장
+        <button class="done-btn-block" onclick="toggleBlockDone(this, 'block_morning')">✓ 완료</button>
+      </div>
+      <div class="day-body">
+        <div class="place-item" id="item_5">
+        <button class="done-btn" onclick="toggleDone(this, 'item_5')">✓ 완료</button>
+          <div class="place-icon">🎟️</div>
+          <div style="width:100%;">
+            <div class="place-name">USJ 입장 — 바우처 확인</div>
+            <div class="place-desc">아빠와 가족 바우처가 달라요 — 각자 해당 바우처 QR 제시</div>
+            <div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;">
+              <div style="display:flex;align-items:center;gap:8px;font-size:12.5px;">
+                <span style="background:#2c3e7a;color:white;border-radius:12px;padding:2px 8px;font-size:11px;font-weight:700;flex-shrink:0;">아빠</span>
+                USJ 입장권 + 슈퍼마리오 입장권
+                <a href="https://drive.google.com/file/d/1A7_xvTf7RHxRFaM0nLRwxTqN-7lr28qq/view?usp=drive_link" target="_blank" style="color:#2c3e7a;font-weight:700;font-size:11px;text-decoration:none;border:1px solid #c5d0ec;border-radius:20px;padding:1px 7px;background:#f5f7ff;flex-shrink:0;">📄 바우처</a>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;font-size:12.5px;">
+                <span style="background:#8e44ad;color:white;border-radius:12px;padding:2px 8px;font-size:11px;font-weight:700;flex-shrink:0;">가족</span>
+                USJ 입장권 + 익스프레스 패스 7
+                <a href="https://drive.google.com/file/d/1DF-3Bwv43ICjCON2gu2D1Yl9ODojF_7v/view?usp=drive_link" target="_blank" style="color:#8e44ad;font-weight:700;font-size:11px;text-decoration:none;border:1px solid #dcc5ec;border-radius:20px;padding:1px 7px;background:#faf5ff;flex-shrink:0;">📄 바우처</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="place-item" id="item_6">
+        <button class="done-btn" onclick="toggleDone(this, 'item_6')">✓ 완료</button>
+          <div class="place-icon">🎢</div>
+          <div style="width:100%;">
+            <div class="place-name">할리우드 드림 더 라이드 — 백드롭 <span style="color:#c0392b;font-size:12px;font-weight:700;">🏃 입장 직후 바로!</span></div>
+            <div class="place-desc">뒤로 달리는 롤러코스터 / 신장 132cm 이상 탑승 가능 / 오전 오픈런 필수 — 오후엔 대기 2시간+</div>
+            <div style="background:#fff3f3;border-radius:6px;padding:8px 12px;margin:6px 0;font-size:12px;color:#c0392b;font-weight:600;">
+              ⚠️ 아빠는 탑승 불가 — 가족만 탑승 / 아빠는 짐 보관 후 합류 대기
+            </div>
+            <div style="background:#f0f4ff;border-radius:6px;padding:8px 12px;margin:6px 0;font-size:12px;">
+              <div style="font-weight:700;color:#2c3e7a;margin-bottom:4px;">🚶 USJ 입구 → 할리우드 드림 더 라이드 (도보 약 3분)</div>
+              <div style="color:#444;">입구 통과 → 정면 할리우드 에리어 직진 → 오른쪽에 보임</div>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px;">
+              <a class="map-link" href="https://maps.google.com/?place_id=ChIJe0vaVJHoAGARiQnzn8ODfPE" target="_blank">📍 지도 보기</a>
+              <a class="route-link" style="background:#c0392b;font-size:11px;" href="https://www.google.com/maps/dir/?api=1&origin=34.665677,135.432319&destination=34.6665133,135.4338993&travelmode=walking" target="_blank">🗺️ 입구 → 라이드 경로</a>
+            </div>
+          </div>
+        </div>
+        <div class="place-item" id="item_6b">
+        <button class="done-btn" onclick="toggleDone(this, 'item_6b')">✓ 완료</button>
+          <div class="place-icon">🎢</div>
+          <div style="width:100%;">
+            <div class="place-name">할리우드 드림 더 라이드 <span style="color:#555;font-size:12px;">(정방향)</span></div>
+            <div class="place-desc">백드롭 바로 옆 / 앞을 보며 달리는 정방향 버전 / 같은 위치라 대기 줄 확인 후 바로 탑승</div>
+            <div style="background:#fff3f3;border-radius:6px;padding:8px 12px;margin:6px 0;font-size:12px;color:#c0392b;font-weight:600;">
+              ⚠️ 아빠는 탑승 불가 — 가족만 탑승
+            </div>
+            <a class="map-link" href="https://maps.google.com/?place_id=ChIJe0vaVJHoAGARiQnzn8ODfPE" target="_blank">📍 지도 보기</a>
+          </div>
+        </div>
+        <div class="place-item" id="item_6d">
+        <button class="done-btn" onclick="toggleDone(this, 'item_6d')">✓ 완료</button>
+          <div class="place-icon">🦈</div>
+          <div>
+            <div class="place-name">죠스 <span style="color:#555;font-size:12px;">— 4명 모두 일반 대기줄</span></div>
+            <div class="place-desc">익스프레스 패스 미사용 / 4명 함께 대기줄로 탑승 / 오전 일찍 탈수록 대기 짧음</div>
+          </div>
+        </div>
+        <div class="place-item" id="item_6e">
+        <button class="done-btn" onclick="toggleDone(this, 'item_6e')">✓ 완료</button>
+          <div class="place-icon">🦕</div>
+          <div>
+            <div class="place-name">쥬라기 공원 더 라이드 <span style="color:#555;font-size:12px;">— 죠스 다음, 오전 완료</span></div>
+            <div class="place-desc">☆ 익스프레스 선택권 사용 / 죠스 타고 바로 이동해서 연속 탑승</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 오후: 슈퍼 닌텐도 월드 -->
+      <div id="block_afternoon" style="background:#e8f0fa;border-left:4px solid #2c3e7a;padding:10px 20px;font-size:12px;font-weight:700;color:#1a2d6b;letter-spacing:1px;position:relative;">
+        🌤️ 오후 — 슈퍼 닌텐도 월드 입장
+        <button class="done-btn-block" onclick="toggleBlockDone(this, 'block_afternoon')">✓ 완료</button>
+      </div>
+      <div class="day-body">
+        <div class="place-item" id="item_7">
+        <button class="done-btn" onclick="toggleDone(this, 'item_7')">✓ 완료</button>
+          <div class="place-icon">🎮</div>
+          <div style="width:100%;">
+            <div class="place-name">슈퍼 닌텐도 월드 입장 <span style="color:#c0392b;font-size:12px;font-weight:700;">⏰ 14:00 입장 (아빠 지정)</span></div>
+            <div class="place-desc">파워업 밴드 현장 구매 권장 (약 3,800엔) / 가족은 USJ 앱으로 오전에 오후 입장 시간 선점</div>
+            <div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;">
+              <div style="display:flex;align-items:center;gap:8px;font-size:12.5px;">
+                <span style="background:#2c3e7a;color:white;border-radius:12px;padding:2px 8px;font-size:11px;font-weight:700;flex-shrink:0;">아빠</span>
+                슈퍼마리오 입장권 포함 — <b style="color:#c0392b;">14:00 사전예약 확정</b>
+                <a href="https://drive.google.com/file/d/1A7_xvTf7RHxRFaM0nLRwxTqN-7lr28qq/view?usp=drive_link" target="_blank" style="color:#2c3e7a;font-weight:700;font-size:11px;text-decoration:none;border:1px solid #c5d0ec;border-radius:20px;padding:1px 7px;background:#f5f7ff;flex-shrink:0;">📄 바우처</a>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:8px;font-size:12.5px;">
+                <span style="background:#8e44ad;color:white;border-radius:12px;padding:2px 8px;font-size:11px;font-weight:700;flex-shrink:0;margin-top:2px;">가족</span>
+                <div style="display:flex;flex-direction:column;gap:4px;">
+                  <span>익스프레스 패스 7 오후 활용 — 당일 USJ 앱으로 입장 시간 선점</span>
+                  <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                    <a href="https://drive.google.com/file/d/1CwMCjj4DVDzehA7pQ_GbeEXkmHjh1rDi/view?usp=drive_link" target="_blank" style="color:#8e44ad;font-weight:700;font-size:11px;text-decoration:none;border:1px solid #dcc5ec;border-radius:20px;padding:1px 7px;background:#faf5ff;">📄 패스 1인</a>
+                    <a href="https://drive.google.com/file/d/1JbyDsANM4YybW3cXbdBysjkpj-_4WOa4/view?usp=drive_link" target="_blank" style="color:#8e44ad;font-weight:700;font-size:11px;text-decoration:none;border:1px solid #dcc5ec;border-radius:20px;padding:1px 7px;background:#faf5ff;">📄 패스 2인</a>
+                    <a href="https://drive.google.com/file/d/12c1zfawGH_Y4cVM9FwNbnSLbe1Efjz1e/view?usp=drive_link" target="_blank" style="color:#8e44ad;font-weight:700;font-size:11px;text-decoration:none;border:1px solid #dcc5ec;border-radius:20px;padding:1px 7px;background:#faf5ff;">📄 패스 3인</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a class="map-link" href="https://maps.google.com/?place_id=ChIJXeLVg9DgAGARqlIyMCX-BTY" target="_blank" style="margin-top:6px;">📍 지도 보기</a>
+          </div>
+        </div>
+
+        <div class="place-item" id="item_8">
+        <button class="done-btn" onclick="toggleDone(this, 'item_8')">✓ 완료</button>
+          <div class="place-icon">🎢</div>
+          <div style="width:100%;">
+            <div class="place-name">익스프레스 패스 7 — 어트랙션 탑승 시간표 <span style="color:#c0392b;font-size:12px;">가족 3인 / 아빠는 해당 없음</span></div>
+            <div class="place-desc" style="margin-bottom:8px;">각자 해당 바우처 QR 제시 / 지정 시간 10분 전 도착 권장 / 양도 불가 · 1매 1인 전용</div>
+            <div style="background:#f8f4ff;border-radius:6px;overflow:hidden;font-size:12.5px;">
+              <div style="background:#8e44ad;color:white;padding:7px 12px;font-weight:700;font-size:11px;letter-spacing:1px;">📋 어트랙션 탑승 스케줄 (가족 3인 공통)</div>
+              <table style="width:100%;border-collapse:collapse;margin:0;">
+                <tr style="background:#faf5ff;">
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;font-weight:700;color:#8e44ad;white-space:nowrap;">13:50–14:50</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;font-weight:700;">🎮 슈퍼 닌텐도 월드™ 입장</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;color:#888;font-size:11px;">입장 후 아래 어트랙션 이용</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;font-weight:700;color:#2c3e7a;white-space:nowrap;">13:50–14:20</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;">🏎️ 마리오 카트: 쿠파의 도전™</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;color:#888;font-size:11px;">닌텐도 월드 내</td>
+                </tr>
+                <tr style="background:#fafafa;">
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;font-weight:700;color:#2c3e7a;white-space:nowrap;">14:20–14:50</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;">🦖 요시의 어드벤처™</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;color:#888;font-size:11px;">닌텐도 월드 내</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;font-weight:700;color:#2c3e7a;white-space:nowrap;">14:50–15:20</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;">⛏️ 마인카트 광란™</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;color:#888;font-size:11px;">닌텐도 월드 내</td>
+                </tr>
+                <tr style="background:#fafafa;">
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;font-weight:700;color:#888;white-space:nowrap;">시간 자유</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;">🧌 미니언 메이헴</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;color:#888;font-size:11px;">시간 지정 없음</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;font-weight:700;color:#888;white-space:nowrap;">시간 자유</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;">⚡ 해리포터 앤 더 포비든 저니™</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;color:#888;font-size:11px;">히포그리프와 함께 오후 연속 탑승</td>
+                </tr>
+                <tr style="background:#fafafa;">
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;font-weight:700;color:#2c3e7a;white-space:nowrap;">16:10–16:40</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;">🦅 플라이트 오브 더 히포그리프™</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;color:#888;font-size:11px;">해리포터 구역</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;font-weight:700;color:#888;white-space:nowrap;">오전 완료</td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;">🦈 죠스 <span style="color:#27ae60;font-size:11px;font-weight:700;">✓ 4명 일반 대기줄로 오전 탑승</span></td>
+                  <td style="padding:8px 12px;border-bottom:1px solid #ead9f7;color:#888;font-size:11px;">익스프레스 미사용</td>
+                </tr>
+                <tr style="background:#fafafa;">
+                  <td style="padding:8px 12px;font-weight:700;color:#888;white-space:nowrap;">오전 완료</td>
+                  <td style="padding:8px 12px;">🦕 쥬라기 공원 더 라이드 <span style="color:#27ae60;font-size:11px;font-weight:700;">✓ 죠스 다음 연속 탑승</span></td>
+                  <td style="padding:8px 12px;color:#888;font-size:11px;">☆ 익스프레스 선택권 사용</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 저녁: 소라니와 온천 -->
+      <div id="block_evening" style="background:#fff3e0;border-left:4px solid #e67e22;padding:10px 20px;font-size:12px;font-weight:700;color:#7d3c00;letter-spacing:1px;position:relative;">
+        🌙 저녁 — 소라니와 온천 (USJ 퇴장 후)
+        <button class="done-btn-block" onclick="toggleBlockDone(this, 'block_evening')">✓ 완료</button>
+      </div>
+      <div class="day-body">
+        <div class="place-item" id="item_9">
+        <button class="done-btn" onclick="toggleDone(this, 'item_9')">✓ 완료</button>
+          <div class="place-icon">♨️</div>
+          <div style="width:100%;">
+            <div class="place-name">소라니와 온천</div>
+            <div class="place-desc">오사카 베이타워 내 · 11:00~23:00 / 조이패스로 무료 입장 — 각자 바우처 제시</div>
+
+            <!-- 이동 경로 -->
+            <div style="background:#f0f4ff;border-radius:6px;padding:10px 12px;margin:8px 0;font-size:12px;">
+              <div style="font-weight:700;color:#2c3e7a;margin-bottom:6px;">🚆 USJ → 소라니와 온천 이동 (약 20분)</div>
+              <div style="display:flex;flex-direction:column;gap:4px;color:#444;">
+                <div>① 유니버셜시티역 → <b>니시쿠조역</b> (JR 유메사키선, 2정거장, 약 3분)</div>
+                <div>② 니시쿠조역 → <b>벤텐초역</b> (오사카 메트로 중앙선, 1정거장, 약 2분)</div>
+                <div>③ 벤텐초역 → 소라니와 온천 (도보 약 5분 / 오사카 베이타워 직결)</div>
+              </div>
+              <div style="margin-top:6px;color:#888;font-size:11px;">💡 ICOCA 이용 / 벤텐초역과 오사카 베이타워가 직결되어 있어 길 찾기 쉬워요</div>
+            </div>
+
+            <!-- 바우처 -->
+            <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:6px;">
+              <div style="display:flex;align-items:center;gap:8px;font-size:12.5px;">
+                <span style="background:#2c3e7a;color:white;border-radius:12px;padding:2px 8px;font-size:11px;font-weight:700;flex-shrink:0;">아빠</span>
+                조이패스 포함 (아빠 바우처에 포함)
+                <a href="https://drive.google.com/file/d/1A7_xvTf7RHxRFaM0nLRwxTqN-7lr28qq/view?usp=drive_link" target="_blank" style="color:#2c3e7a;font-weight:700;font-size:11px;text-decoration:none;border:1px solid #c5d0ec;border-radius:20px;padding:1px 7px;background:#f5f7ff;flex-shrink:0;">📄 바우처</a>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;font-size:12.5px;">
+                <span style="background:#8e44ad;color:white;border-radius:12px;padding:2px 8px;font-size:11px;font-weight:700;flex-shrink:0;">가족</span>
+                간사이 조이패스 (가족 3인 바우처)
+                <a href="https://drive.google.com/file/d/1Xpfq8maibztEKxZWD48Gq8PLmXMHvZpb/view?usp=drive_link" target="_blank" style="color:#8e44ad;font-weight:700;font-size:11px;text-decoration:none;border:1px solid #dcc5ec;border-radius:20px;padding:1px 7px;background:#faf5ff;flex-shrink:0;">📄 바우처</a>
+              </div>
+            </div>
+            <a class="route-link" style="background:#e67e22;font-size:11px;" href="https://www.google.com/maps/dir/?api=1&origin=34.665677,135.432319&destination=34.6703579,135.4595476&travelmode=transit" target="_blank">🗺️ 경로 보기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 3 -->
+    <div class="day-card">
+      <div class="day-header">
+        <div class="day-badge">3</div>
+        <div class="day-info">
+          <div class="day-date">May 14, Thursday</div>
+          <div class="day-name">나라 사슴공원 → 교토 관광</div>
+        </div>
+        <div class="day-hotel">
+          <span class="day-hotel-label">숙소</span>
+          호텔 에미온 교토
+          <a href="https://www.hotel-emion.jp/kyoto/" target="_blank" style="display:block;font-size:10px;color:rgba(255,255,255,0.55);text-decoration:underline;margin-top:3px;">🌐 홈페이지</a>
+        </div>
+      </div>
+      <!-- 아침 할일 -->
+      <div style="background:#e8f4e8;border-left:4px solid #27ae60;padding:10px 20px;font-size:12px;font-weight:700;color:#1a5c2a;letter-spacing:1px;">
+        🌅 아침 — 출발 전 할일 (조식 후)
+      </div>
+      <div class="day-body">
+        <div class="place-item" id="item_day3_morning">
+        <button class="done-btn" onclick="toggleDone(this, 'item_day3_morning')">✓ 완료</button>
+          <div class="place-icon">🧳</div>
+          <div style="width:100%;">
+            <div class="place-name">짐 호텔 에미온 교토로 배송 (야마토 운수 당일 배송)</div>
+            <div class="place-desc">호텔 에미온 교토가 교토시 시모교구(下京区) — 야마토 운수 당일 배송 권역 ✅ / 저녁 체크인 시 짐 도착 보장</div>
+            <div style="background:#f0f8f0;border-radius:6px;padding:10px 12px;margin:8px 0;font-size:12px;">
+              <div style="font-weight:700;color:#27ae60;margin-bottom:6px;">📦 배송 방법 (전날 체크인 시 프런트에서 확인 완료)</div>
+              <div style="display:flex;flex-direction:column;gap:4px;color:#444;">
+                <div>① <b>07:30~08:00</b> 유니버셜 포트 호텔 프런트에서 배송 접수 — <b style="color:#c0392b;">오전 11시 전 필수!</b></div>
+                <div>② 배송지: <b>Hotel Emion Kyoto</b> — 〒600-8842 京都市下京区朱雀殿口町20-4</div>
+                <div>③ 본인 이름 + 체크인 날짜(5/14) 기재</div>
+                <div>④ 비용: 약 1,500~2,000엔/개 / 저녁 체크인 시 짐 도착 ✅</div>
+              </div>
+              <div style="margin-top:6px;color:#888;font-size:11px;">💡 나라·교토 관광 내내 짐 없이 가볍게! / 일본어: "荷物を送りたいです (니모츠오 오쿠리타이데스)"</div>
+            </div>
+            <a class="route-link" style="background:#27ae60;font-size:11px;" href="https://maps.google.com/?place_id=ChIJPWpABJIHAWARcAQKIfjRAjs" target="_blank">📍 호텔 에미온 교토 위치</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="transport-bar">
+        <span class="transport-bar-text">🚆 ① 유니버셜 에리어 → 오사카 난바 → 긴테츠나라역: 약 1시간 20분 / ICOCA 이용<br>
+        <span style="font-size:11px;font-weight:400;">💡 긴테츠 급행 680엔 / 긴테츠나라역 2번 출구 → 도보 5분으로 공원 도착</span></span>
+        <a class="route-link" href="https://www.google.com/maps/dir/?api=1&origin=34.666366,135.438085&destination=34.684248,135.827528&travelmode=transit" target="_blank">🗺️ 경로 보기</a>
+      </div>
+      <div class="day-body">
+        <div class="place-item" id="item_10">
+        <button class="done-btn" onclick="toggleDone(this, 'item_10')">✓ 완료</button>
+          <div class="place-icon">🦌</div>
+          <div>
+            <div class="place-name">나라 사슴공원 + 도다이지 <span style="color:#c0392b;font-size:12px;">오전 일찍 출발 필수</span></div>
+            <div class="place-desc">약 1,200마리 자유방목 사슴 / 공원 무료 · 센베 200엔 / 소요 1.5~2시간<br>긴테츠나라역 2번 출구 → 도보 5분으로 공원 바로 접근 가능</div>
+            <a class="map-link" href="https://maps.google.com/?place_id=ChIJYWCMvZY5AWARVnREV_OsbPk" target="_blank">📍 나라 사슴공원</a>
+            &nbsp;<a class="map-link" href="https://maps.google.com/?place_id=ChIJ3XYIepA5AWARjzzVnT-skPg" target="_blank">📍 도다이지</a>
+          </div>
+        </div>
+      </div>
+      <div class="transport-bar">
+        <span class="transport-bar-text">🚆 ② 긴테츠나라역 → 교토역: 긴테츠 직통 약 45분 / ICOCA 이용 (760엔)<br>
+        <span style="font-size:11px;font-weight:400;">💡 교토역 도착 후 후시미이나리는 JR 이나리역 1분 (교토역에서 JR로 환승)</span></span>
+        <a class="route-link" href="https://www.google.com/maps/dir/?api=1&origin=34.684248,135.827528&destination=34.985849,135.758767&travelmode=transit" target="_blank">🗺️ 경로 보기</a>
+      </div>
+      <div class="day-body">
+        <!-- 점심 선택 -->
+        <div class="place-item" id="item_10_lunch">
+        <button class="done-btn" onclick="toggleDone(this, 'item_10_lunch')">✓ 완료</button>
+          <div class="place-icon">🍽️</div>
+          <div style="width:100%;">
+            <div class="place-name">교토역 점심 <span style="color:#888;font-size:12px;">13:00~</span></div>
+            <div class="place-desc">나라에서 도착 후 교토역 주변에서 점심 / 아래에서 선택하세요!</div>
+            <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">
+
+              <!-- 옵션 1 -->
+              <div style="border:2px solid #e8e4dd;border-radius:8px;overflow:hidden;transition:all 0.2s;" id="lunch_opt1" onclick="selectLunch(1)">
+                <div style="display:flex;align-items:center;gap:12px;padding:10px 14px;cursor:pointer;background:#fafafa;">
+                  <div style="width:28px;height:28px;border-radius:50%;background:#1F3864;color:white;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0;">1</div>
+                  <div style="flex:1;">
+                    <div style="font-weight:700;font-size:13.5px;">🥩 와규 스키야키</div>
+                    <div style="font-size:12px;color:#888;margin-top:2px;">교토역 인근 / 고급 와규 스키야키 코스</div>
+                  </div>
+                  <a href="https://maps.app.goo.gl/a1CZ69eHakjZhxSX6" target="_blank" onclick="event.stopPropagation()" style="color:#2c3e7a;font-weight:700;font-size:11px;text-decoration:none;border:1px solid #c5d0ec;border-radius:20px;padding:3px 10px;background:#f5f7ff;flex-shrink:0;">📍 지도</a>
+                </div>
+              </div>
+
+              <!-- 옵션 2 -->
+              <div style="border:2px solid #e8e4dd;border-radius:8px;overflow:hidden;" id="lunch_opt2" onclick="selectLunch(2)">
+                <div style="display:flex;align-items:center;gap:12px;padding:10px 14px;cursor:pointer;background:#fafafa;">
+                  <div style="width:28px;height:28px;border-radius:50%;background:#1F3864;color:white;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0;">2</div>
+                  <div style="flex:1;">
+                    <div style="font-weight:700;font-size:13.5px;">🍣 스시</div>
+                    <div style="font-size:12px;color:#888;margin-top:2px;">교토역 인근 / 신선한 스시</div>
+                  </div>
+                  <a href="https://maps.app.goo.gl/GwN51tR2K5BRoHfS6" target="_blank" onclick="event.stopPropagation()" style="color:#2c3e7a;font-weight:700;font-size:11px;text-decoration:none;border:1px solid #c5d0ec;border-radius:20px;padding:3px 10px;background:#f5f7ff;flex-shrink:0;">📍 지도</a>
+                </div>
+              </div>
+
+              <!-- 옵션 3 -->
+              <div style="border:2px solid #e8e4dd;border-radius:8px;overflow:hidden;" id="lunch_opt3" onclick="selectLunch(3)">
+                <div style="display:flex;align-items:center;gap:12px;padding:10px 14px;cursor:pointer;background:#fafafa;">
+                  <div style="width:28px;height:28px;border-radius:50%;background:#1F3864;color:white;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0;">3</div>
+                  <div style="flex:1;">
+                    <div style="font-weight:700;font-size:13.5px;">🍜 라멘</div>
+                    <div style="font-size:12px;color:#888;margin-top:2px;">교토역 인근 / 교토식 라멘</div>
+                  </div>
+                  <a href="https://maps.app.goo.gl/wveibHzyoe8RWMSZ8" target="_blank" onclick="event.stopPropagation()" style="color:#2c3e7a;font-weight:700;font-size:11px;text-decoration:none;border:1px solid #c5d0ec;border-radius:20px;padding:3px 10px;background:#f5f7ff;flex-shrink:0;">📍 지도</a>
+                </div>
+              </div>
+
+            </div>
+            <div id="lunch_selected" style="display:none;margin-top:8px;padding:8px 12px;background:#e8f4e8;border-radius:6px;font-size:12px;color:#1a5c2a;font-weight:700;"></div>
+          </div>
+        </div>
+
+        <div class="place-item" id="item_11">
+        <button class="done-btn" onclick="toggleDone(this, 'item_11')">✓ 완료</button>
+          <div class="place-icon">⛩️</div>
+          <div style="width:100%;">
+            <div class="place-name">후시미이나리 타이샤 <span style="color:#888;font-size:12px;">오후 13:30~</span></div>
+            <div class="place-desc">빨간 도리이 터널 / 교토역에서 JR 이나리역 2분 / 소요 1~1.5시간 / 입장 무료 · 24시간</div>
+            <div style="background:#f0f4ff;border-radius:6px;padding:7px 10px;margin:6px 0;font-size:12px;color:#444;">
+              🚆 후시미이나리 → 기요미즈데라: JR 이나리역 → 교토역 → 버스 206번 → 기요미즈미치 하차 / 약 30분
+            </div>
+            <a class="map-link" href="https://maps.google.com/?place_id=ChIJIW0uPRUPAWAR6eI6dRzKGns" target="_blank">📍 지도 보기</a>
+            <a class="route-link" style="background:#555;font-size:11px;margin-left:6px;" href="https://www.google.com/maps/dir/?api=1&origin=34.9676945,135.7791876&destination=34.9946662,135.784661&travelmode=transit" target="_blank">🗺️ 기요미즈데라로</a>
+          </div>
+        </div>
+
+        <div class="place-item" id="item_12">
+        <button class="done-btn" onclick="toggleDone(this, 'item_12')">✓ 완료</button>
+          <div class="place-icon">🌿</div>
+          <div style="width:100%;">
+            <div class="place-name">기요미즈데라 <span style="color:#888;font-size:12px;">오후 15:00~</span></div>
+            <div class="place-desc">교토 절경 전망대 · 신록 시즌 절경 / 입장료 500엔 / 운영 06:00~18:00 / 소요 1시간</div>
+            <div style="background:#f0f4ff;border-radius:6px;padding:7px 10px;margin:6px 0;font-size:12px;color:#444;">
+              🚶 기요미즈데라 → 니넨자카·산넨자카: 도보 5분 / 내려오면서 자연스럽게 연결
+            </div>
+            <a class="map-link" href="https://maps.google.com/?place_id=ChIJB_vchdMIAWARujTEUIZlr2I" target="_blank">📍 지도 보기</a>
+          </div>
+        </div>
+
+        <div class="place-item" id="item_12b">
+        <button class="done-btn" onclick="toggleDone(this, 'item_12b')">✓ 완료</button>
+          <div class="place-icon">🏮</div>
+          <div style="width:100%;">
+            <div class="place-name">니넨자카 · 산넨자카 거리 구경 <span style="color:#888;font-size:12px;">오후 16:00~</span></div>
+            <div class="place-desc">기요미즈데라에서 내려오며 자연스럽게 연결 / 전통 돌담길 · 말차 아이스크림 · 기념품 / 소요 1시간</div>
+            <div style="background:#f0f4ff;border-radius:6px;padding:7px 10px;margin:6px 0;font-size:12px;color:#444;">
+              🚶 니넨자카 → 가와라마치: 도보 20분 or 버스 / 니시키 시장 지나서 가와라마치 상권으로 연결
+            </div>
+            <a class="map-link" href="https://maps.google.com/?place_id=ChIJlwyrGNAIAWARNb5hUHdZruY" target="_blank">📍 지도 보기</a>
+            <a class="route-link" style="background:#555;font-size:11px;margin-left:6px;" href="https://www.google.com/maps/dir/?api=1&origin=34.998174,135.780858&destination=35.0037565,135.76874859999998&travelmode=walking" target="_blank">🗺️ 가와라마치로</a>
+          </div>
+        </div>
+
+        <div class="place-item" id="item_12c">
+        <button class="done-btn" onclick="toggleDone(this, 'item_12c')">✓ 완료</button>
+          <div class="place-icon">🍜</div>
+          <div style="width:100%;">
+            <div class="place-name">가와라마치에서 저녁 식사 <span style="color:#888;font-size:12px;">저녁 17:30~</span></div>
+            <div class="place-desc">교토 시내 최대 번화가 / 니시키 시장 인근 · 교토 라멘·오반자이·이자카야 등 선택지 풍부</div>
+            <div style="background:#fff8f0;border-radius:6px;padding:7px 10px;margin:6px 0;font-size:12px;color:#444;">
+              🚆 가와라마치 → 호텔 에미온 교토: 한큐 교토선 가와라마치역 → 교토역 방면 / 약 15분
+            </div>
+            <a class="map-link" href="https://maps.google.com/?place_id=ChIJT8uMzZwIAWARnGzsARCjnrY" target="_blank">📍 니시키 시장</a>
+            <a class="route-link" style="background:#1F6B3A;font-size:11px;margin-left:6px;" href="https://www.google.com/maps/dir/?api=1&origin=35.0037565,135.76874859999998&destination=34.989476,135.742488&travelmode=transit" target="_blank">🗺️ 호텔로 귀가</a>
+          </div>
+        </div>
+
+        <div class="place-item" id="item_12d">
+        <button class="done-btn" onclick="toggleDone(this, 'item_12d')">✓ 완료</button>
+          <div class="place-icon">♨️</div>
+          <div>
+            <div class="place-name">호텔 에미온 교토 온천 <span style="color:#888;font-size:12px;">귀가 후</span></div>
+            <div class="place-desc">호텔 내 온천 / 하루 종일 나라·교토 관광 피로 회복 / 숙박 고객 이용 가능</div>
+            <div style="margin:6px 0;">
+              <a href="https://www.hotel-emion.jp/kyoto/" target="_blank" style="display:inline-flex;align-items:center;gap:4px;font-size:11px;color:#1F3864;font-weight:700;text-decoration:none;border:1px solid #1F3864;border-radius:20px;padding:3px 10px;background:#f0f4ff;">🌐 호텔 홈페이지</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 4 -->
+    <div class="day-card">
+      <div class="day-header">
+        <div class="day-badge">4</div>
+        <div class="day-info">
+          <div class="day-date">May 15, Friday</div>
+          <div class="day-name">교토 → 고베</div>
+        </div>
+        <div class="day-hotel">
+          <span class="day-hotel-label">숙소</span>
+          메리켄 파크 오리엔탈 호텔
+          <a href="https://www.kobe-orientalhotel.co.jp/meriken/" target="_blank" style="display:block;font-size:10px;color:rgba(255,255,255,0.55);text-decoration:underline;margin-top:3px;">🌐 홈페이지</a>
+        </div>
+      </div>
+
+      <!-- 아침 -->
+      <div style="background:#fff8e8;border-left:4px solid #f39c12;padding:10px 20px;font-size:12px;font-weight:700;color:#7d5c00;letter-spacing:1px;">
+        🌅 아침 — 조식 후 고베로 이동
+      </div>
+      <div class="day-body">
+        <div class="place-item" id="item_day4_breakfast">
+        <button class="done-btn" onclick="toggleDone(this, 'item_day4_breakfast')">✓ 완료</button>
+          <div class="place-icon">🍳</div>
+          <div>
+            <div class="place-name">호텔 에미온 교토 조식</div>
+            <div class="place-desc">조식 후 체크아웃 → 고베로 이동</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="transport-bar">
+        <span class="transport-bar-text">🚆 교토역 → 고베(산노미야역): JR 신쾌속 약 55분 / ICOCA 이용 (1,100엔)<br>
+        <span style="font-size:11px;font-weight:400;">💡 교토역 JR 홈 탑승 → 오사카역 경유 → 산노미야 직통 / 메리켄 파크 호텔은 산노미야역에서 도보 15분 또는 택시</span></span>
+        <a class="route-link" href="https://www.google.com/maps/dir/?api=1&origin=34.985849,135.758767&destination=34.694659,135.194954&travelmode=transit" target="_blank">🗺️ 경로 보기</a>
+      </div>
+
+      <!-- 오후 -->
+      <div style="background:#f0f0f0;border-left:4px solid #555;padding:10px 20px;font-size:12px;font-weight:700;color:#333;letter-spacing:1px;">
+        🌤️ 오후 — 고베 관광
+      </div>
+      <div class="day-body">
+
+        <!-- 메리켄 파크 -->
+        <div class="place-item" id="item_16">
+        <button class="done-btn" onclick="toggleDone(this, 'item_16')">✓ 완료</button>
+          <div class="place-icon">⚓</div>
+          <div style="width:100%;">
+            <div class="place-name">메리켄 파크 & 포트타워 <span style="color:#888;font-size:12px;">체크인 후 바로</span></div>
+            <div class="place-desc">호텔 도보 5분 / 항구 산책 · 고베 포트타워 / 소요 30~40분</div>
+            <div style="background:#f0f4ff;border-radius:6px;padding:7px 10px;margin:6px 0;font-size:12px;color:#444;">
+              🚌 메리켄 파크 → 키타노 이진칸: <b>시티루프 버스</b> CL16(메리켄 파크) → CL10(키타노 이진칸) / 1회 탑승 / <b>260엔 ICOCA 가능</b> / 배차 약 20분
+            </div>
+            <div style="margin:4px 0;">
+              <a href="https://www.kobe-orientalhotel.co.jp/meriken/" target="_blank" style="display:inline-flex;align-items:center;gap:4px;font-size:11px;color:#1F3864;font-weight:700;text-decoration:none;border:1px solid #1F3864;border-radius:20px;padding:3px 10px;background:#f0f4ff;">🌐 호텔 홈페이지</a>
+            </div>
+            <a class="map-link" href="https://maps.google.com/?place_id=ChIJZVMziP-OAGAR11WzVqBbDIQ" target="_blank">📍 메리켄 파크</a>
+          </div>
+        </div>
+
+        <!-- 가와사키 굿타임스 월드 -->
+        <div class="place-item" id="item_16b">
+        <button class="done-btn" onclick="toggleDone(this, 'item_16b')">✓ 완료</button>
+          <div class="place-icon">🤖</div>
+          <div style="width:100%;">
+            <div class="place-name">가와사키 굿타임스 월드 (고베 해양박물관 내)</div>
+            <div class="place-desc">신칸센·오토바이·헬기 실물 전시 / 선박 조종 시뮬레이터 등 체험 / 화~일 10:00~18:00 / 입장료 900엔 / 소요 1~1.5시간</div>
+            <a class="map-link" href="https://maps.google.com/?place_id=ChIJT725dwCPAGARanerhwMXY4E" target="_blank">📍 지도 보기</a>
+          </div>
+        </div>
+
+        <!-- 키타노 이진칸 -->
+        <div class="place-item" id="item_17">
+        <button class="done-btn" onclick="toggleDone(this, 'item_17')">✓ 완료</button>
+          <div class="place-icon">🏘️</div>
+          <div style="width:100%;">
+            <div class="place-name">키타노 이진칸 <span style="color:#c0392b;font-size:12px;font-weight:700;">⏰ 09:00~17:00 마감 주의!</span></div>
+            <div class="place-desc">메이지 시대 서양식 구옥 거리 · 이국적 분위기 / 소요 1시간<br>늦어도 15:30 이전 도착 목표</div>
+            <div style="background:#f0f4ff;border-radius:6px;padding:7px 10px;margin:6px 0;font-size:12px;color:#444;">
+              🚌 메리켄 파크 → 키타노 이진칸: 시티루프 버스 CL16 → CL10 / 1회 탑승 / 260엔 ICOCA 가능 / 배차 약 20분
+            </div>
+            <div style="background:#f0f4ff;border-radius:6px;padding:7px 10px;margin:4px 0;font-size:12px;color:#444;">
+              🚶 키타노 이진칸 → 스테이크랜드 고베칸: 도보 약 5분 (내리막)
+            </div>
+            <a class="map-link" href="https://maps.google.com/?place_id=ChIJT6cViuCOAGARegX_ORkvbs0" target="_blank">📍 지도 보기</a>
+          </div>
+        </div>
+
+        <!-- 점심 — 스테이크랜드 고베칸 -->
+        <div class="place-item" id="item_18">
+        <button class="done-btn" onclick="toggleDone(this, 'item_18')">✓ 완료</button>
+          <div class="place-icon">🥩</div>
+          <div style="width:100%;">
+            <div class="place-name">스테이크랜드 고베칸 <span style="color:#888;font-size:12px;">점심 11:00~14:00</span></div>
+            <div class="place-desc">고베규 철판구이 / 키타노 이진칸에서 도보 5분 / 세트 9,500엔~ / 외국인 대응 가능 · 가족 단위 이용 많음<br>예약 불필요 — 오픈 시간에 맞춰 가기 권장</div>
+            <div style="background:#f0f4ff;border-radius:6px;padding:7px 10px;margin:6px 0;font-size:12px;color:#444;">
+              🚶 스테이크랜드 → 난킨마치: 도보 약 10분
+            </div>
+            <a class="map-link" href="https://maps.google.com/?place_id=ChIJVVUFoeSOAGAR4_Sbxs2rOzs" target="_blank">📍 지도 보기</a>
+            <a class="route-link" style="background:#c0392b;font-size:11px;margin-left:6px;" href="https://www.google.com/maps/dir/?api=1&origin=34.7007283,135.19079059999999&destination=34.6930016,135.1917353&travelmode=walking" target="_blank">🗺️ 키타노 → 식당</a>
+          </div>
+        </div>
+
+        <!-- 난킨마치 -->
+        <div class="place-item" id="item_17b">
+        <button class="done-btn" onclick="toggleDone(this, 'item_17b')">✓ 완료</button>
+          <div class="place-icon">🏮</div>
+          <div style="width:100%;">
+            <div class="place-name">난킨마치 (고베 차이나타운)</div>
+            <div class="place-desc">일본 3대 차이나타운 / 만두·찐빵 등 길거리 간식 / 소요 30~1시간</div>
+            <div style="background:#f0f4ff;border-radius:6px;padding:7px 10px;margin:6px 0;font-size:12px;color:#444;">
+              🚶 난킨마치 → 모토마치 상점가: 도보 2분 (바로 옆)
+            </div>
+            <a class="map-link" href="https://maps.google.com/?place_id=ChIJkaqwvf2OAGARARl_1gEYbx0" target="_blank">📍 지도 보기</a>
+          </div>
+        </div>
+
+        <!-- 모토마치 상점가 -->
+        <div class="place-item" id="item_17c">
+        <button class="done-btn" onclick="toggleDone(this, 'item_17c')">✓ 완료</button>
+          <div class="place-icon">🛍️</div>
+          <div style="width:100%;">
+            <div class="place-name">모토마치 상점가</div>
+            <div class="place-desc">난킨마치 바로 옆 전통 쇼핑거리 / 약 1.2km 아케이드 / 소요 30~1시간</div>
+            <div style="background:#f0f4ff;border-radius:6px;padding:7px 10px;margin:6px 0;font-size:12px;color:#444;">
+              🚶 모토마치 → 하버랜드 모자이크: 도보 약 15분
+            </div>
+            <a class="map-link" href="https://maps.google.com/?place_id=ChIJ-8xjmQKPAGARLnD-uksTTOo" target="_blank">📍 지도 보기</a>
+          </div>
+        </div>
+
+        <!-- 저녁 — 하버랜드 모자이크 -->
+        <div class="place-item" id="item_18b">
+        <button class="done-btn" onclick="toggleDone(this, 'item_18b')">✓ 완료</button>
+          <div class="place-icon">🌅</div>
+          <div style="width:100%;">
+            <div class="place-name">하버랜드 모자이크에서 저녁 <span style="color:#888;font-size:12px;">자유 선택</span></div>
+            <div class="place-desc">항구 야경 보며 저녁 / 이탈리안·해산물·라멘·이자카야 등 다양 / 레스토랑 ~21:00<br>모자이크 대관람차 야경도 함께 즐기기 (조이패스 활용 가능)</div>
+            <a class="map-link" href="https://maps.google.com/?place_id=ChIJf0p386qPAGARkwSdWbx_tS8" target="_blank">📍 모자이크 지도</a>
+            <a class="route-link" style="background:#2c5282;font-size:11px;margin-left:6px;" href="https://www.google.com/maps/dir/?api=1&origin=34.688125,135.1864148&destination=34.6799788,135.1846182&travelmode=walking" target="_blank">🗺️ 모토마치 → 모자이크</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- DAY 5 -->
+    <div class="day-card">
+      <div class="day-header">
+        <div class="day-badge">5</div>
+        <div class="day-info">
+          <div class="day-date">May 16, Saturday</div>
+          <div class="day-name">고베 → 귀국</div>
+        </div>
+        <div class="day-hotel">
+          <span class="day-hotel-label">항공편</span>
+          OZ113 · 19:45
+        </div>
+      </div>
+      <div class="transport-bar">
+        <span class="transport-bar-text">🚆 산노미야 → 난바 → 간사이공항 / 전체 약 75분<br>
+        <span style="font-size:11px;font-weight:400;">① 한신전철 산노미야 → 난카이 난바역 약 30분 (330엔 ICOCA) → ② 난카이 특급 라피트 난바 → 간사이공항 약 38분 (1,450엔 / 특급권 별도 창구 구매)</span></span>
+        <a class="route-link" href="https://www.google.com/maps/dir/?api=1&origin=34.694659,135.194954&destination=34.431999,135.236601&travelmode=transit" target="_blank">🗺️ 경로 보기</a>
+      </div>
+      <div class="timeline">
+        <div class="timeline-row">
+          <div class="timeline-time">오전</div>
+          <div class="timeline-desc">메리켄 파크 오리엔탈 호텔 체크아웃 + 짐 정리</div>
+        </div>
+        <div class="timeline-row">
+          <div class="timeline-time">오전~오후</div>
+          <div class="timeline-desc">
+            <b>오사카 난바 쇼핑</b> — 도톤보리 · 신사이바시 / 한신전철로 산노미야 → 난카이 난바역<br>
+            <span style="font-size:12px;color:#888;">💡 난카이 난바역과 JR·지하철 난바역은 다른 역! 쇼핑 후 <b>난카이 난바역</b>으로 이동</span>
+          </div>
+        </div>
+        <div class="timeline-row">
+          <div class="timeline-time">16:30</div>
+          <div class="timeline-desc">
+            <b>난카이 특급 라피트 탑승</b> — 난카이 난바역 출발<br>
+            <span style="font-size:12px;color:#888;">🎫 특급권(530엔/인) 창구 구매 + ICOCA 터치 / 전석 지정석으로 편하게 이동</span>
+          </div>
+        </div>
+        <div class="timeline-row">
+          <div class="timeline-time">17:10~17:30</div>
+          <div class="timeline-desc">간사이공항 제2터미널 도착 (탑승 2시간 전 목표)</div>
+        </div>
+        <div class="timeline-row">
+          <div class="timeline-time">19:45</div>
+          <div class="timeline-desc"><b>OZ113 탑승</b> → 인천 21:40 도착</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. 메모 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <span class="section-title">📝 기타 메모</span>
+    </div>
+    <ul class="memo-list">
+      <li><b style="color:#1a1a2e;">교통카드: ICOCA 추천 (간사이 레일웨이 패스 비추천)</b> — 패스는 JR·버스 불가, 2024년 이후 가격 25~30% 인상으로 4인 기준 ICOCA가 약 4만엔 절약. 교토→고베 JR 구간도 그냥 탑승 가능</li>
+      <li><b style="color:#1a1a2e;">ICOCA 충전 권장액</b> — 아빠 9,000엔 / 아내·자녀 각 7,000엔 / 4인 합계 약 30,000엔 (간사이공항 도착 후 JR 창구에서 구매·충전)</li>
+      <li><b style="color:#1a1a2e;">귀국일 교통</b> — 한신전철 산노미야→난바 (330엔) → 난카이 특급 라피트 난바→간사이공항 (1,450엔) / 특급권(530엔)은 난카이 난바역 창구 별도 구매. ⚠️ 난카이 난바역 ≠ JR·지하철 난바역</li>
+      <li>5/14 나라 일정: 오전 일찍 출발 필수 — 유니버셜→나라 이동만 1시간 20분 소요</li>
+      <li>긴테츠나라역 2번 출구 → 도보 5분이면 사슴공원 / 코인로커 활용 권장 (짐 맡기고 관람)</li>
+      <li>아버지 익스트림 어트랙션 탑승 불가 — 엑스프레스 패스는 탑승 가족 인원만 구매</li>
+      <li>USJ 엑스프레스 패스 양도 절대 불가 (1매 1인, 당일 한정)</li>
+      <li>간사이 조이패스 첫 시설 이용 후 7일 유효, 동일 시설 재입장 불가</li>
+      <li>골든위크 직후 (5/12~) — 관광지 한산, 비수기 가격 유지</li>
+    </ul>
+  </div>
+
+  <!-- 4. 바우처 모음 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <span class="section-title">🎫 바우처 모음 (클룩)</span>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>항목</th>
+          <th>대상</th>
+          <th>상태</th>
+          <th>바우처</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>USJ 입장권 + 익스프레스 패스 7</td>
+          <td>아내 + 자녀 2인</td>
+          <td style="color:#27ae60;font-weight:700;">✅ 완료</td>
+          <td><a href="https://drive.google.com/file/d/1DF-3Bwv43ICjCON2gu2D1Yl9ODojF_7v/view?usp=drive_link" target="_blank" style="color:#2c3e7a;font-weight:700;text-decoration:none;">📄 바우처 열기</a></td>
+        </tr>
+        <tr>
+          <td>USJ 입장권 + 슈퍼마리오 입장권 + 조이패스</td>
+          <td>아빠 (1명)</td>
+          <td style="color:#27ae60;font-weight:700;">✅ 완료</td>
+          <td><a href="https://drive.google.com/file/d/1A7_xvTf7RHxRFaM0nLRwxTqN-7lr28qq/view?usp=drive_link" target="_blank" style="color:#2c3e7a;font-weight:700;text-decoration:none;">📄 바우처 열기</a></td>
+        </tr>
+        <tr>
+          <td>간사이 조이패스</td>
+          <td>아내 + 자녀 2인 (3명)</td>
+          <td style="color:#27ae60;font-weight:700;">✅ 완료</td>
+          <td><a href="https://drive.google.com/file/d/1Xpfq8maibztEKxZWD48Gq8PLmXMHvZpb/view?usp=drive_link" target="_blank" style="color:#2c3e7a;font-weight:700;text-decoration:none;">📄 바우처 열기</a></td>
+        </tr>
+        <tr>
+          <td>JR 하루카 (간사이공항 → 니시쿠조)</td>
+          <td>아빠 (1명) — 아내·자녀는 조이패스에 포함</td>
+          <td style="color:#27ae60;font-weight:700;">✅ 완료</td>
+          <td>
+            <a href="https://drive.google.com/file/d/16CDz5HVg2GJINRtL9OMK8_hfLMzxRG1B/view?usp=drive_link" target="_blank" style="color:#27ae60;font-weight:700;text-decoration:none;">📄 아빠 바우처</a><br>
+            <a href="https://drive.google.com/file/d/1Xpfq8maibztEKxZWD48Gq8PLmXMHvZpb/view?usp=drive_link" target="_blank" style="color:#8e44ad;font-weight:700;text-decoration:none;">📄 조이패스 (가족 3인)</a>
+          </td>
+        </tr>
+        <tr>
+          <td>무제한 와이파이</td>
+          <td>—</td>
+          <td style="color:#27ae60;font-weight:700;">✅ 완료</td>
+          <td style="color:#999;font-size:12px;">공항 현장 수령 (바우처 불필요)</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="font-size:11px;color:#999;margin-top:10px;">※ 바우처는 구글 드라이브에 저장되어 있습니다. 링크 클릭 시 구글 계정 로그인 필요.</p>
+  </div>
+
+</div>
+</body>
+</html>
